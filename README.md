@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fwormhole.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fwormhole?ref=badge_shield)
+
 <img alt="Banner" src="docs/images/banner.jpg"/>
 
 This monorepo contains the reference implementation of the [Wormhole protocol](https://wormholenetwork.com).
@@ -20,3 +22,7 @@ implied. See the License for the specific language governing permissions and lim
 spoken - this is a very complex piece of software which targets a bleeding-edge, experimental smart contract runtime.
 Mistakes happen, and no matter how hard you try and whether you pay someone to audit it, it may eat your tokens, set
 your printer on fire or startle your cat. Cryptocurrencies are a high-risk investment, no matter how fancy.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fwormhole.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fwormhole?ref=badge_large)
